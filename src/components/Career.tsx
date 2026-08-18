@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+          Building <span>→</span>
+          <br /> still developing
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -15,43 +15,43 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Event & student initiative</h4>
+                <h5>College activities</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Active</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              I enjoy organizing and participating in events that bring people
+              together, create momentum, and help ideas move from conversations
+              into action.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Leadership & collaboration</h4>
+                <h5>Learning by building</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Ongoing</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              My work is shaped by initiative, collaboration, and a hands-on
+              mindset. I like learning in public, sharing what I build, and
+              improving through feedback.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Product thinking</h4>
+                <h5>Entrepreneurial mindset</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>Now</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              I’m focused on understanding problems deeply, experimenting with
+              practical solutions, and building prototypes that can turn into
+              useful experiences.
             </p>
           </div>
         </div>

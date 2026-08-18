@@ -31,14 +31,14 @@
   cursor: pointer;
 }
 .navbar-connect {
-  position: absolute;
   display: none;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  font-size: 15px;
-  letter-spacing: 1px;
-  font-weight: 500;
+}
+.navbar-email {
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  color: #ccc;
+  opacity: 0.8;
 }
 .navbar-title {
   font-weight: 700;

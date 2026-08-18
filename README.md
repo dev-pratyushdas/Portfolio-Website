@@ -5,21 +5,13 @@ Feel free to explore the code and use it for learning and inspiration.
 
 ---
 
-## ⚠️ Usage Notice
+## ⚠️ Portfolio Notice
 
-This project is shared for learning purposes only.
+This repository contains the personal portfolio website for Pratyush Das.
 
-Please do NOT:
-- Clone or replicate the full website or design
-- Repost it with minor content changes
-- Use this project for commercial/client work
-- Create tutorials or content using this exact project
+It is built as a portfolio project and is intended for personal use, experimentation, and learning.
 
-If you use parts of the code, you must provide proper credit linking back to the original repository.
-
-Build your own version — don’t just copy.
-
-— Moncy Yohannan
+— Pratyush Das
 
 ---
 

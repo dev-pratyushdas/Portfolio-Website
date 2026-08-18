@@ -19,8 +19,8 @@
   position: fixed;
   width: 300px;
   height: 300px;
-  background-color: #fb8dff;
-  box-shadow: inset -50px 40px 50px rgba(84, 0, 255, 0.6);
+  background-color: rgba(215, 25, 43, 0.7);
+  box-shadow: inset -40px 30px 50px rgba(122, 8, 20, 0.8);
   filter: blur(60px);
   border-radius: 50%;
   animation: loadingCircle 5s linear infinite;
@@ -58,8 +58,8 @@
   display: none;
   width: 300px;
   height: 300px;
-  background-color: #fb8dff;
-  box-shadow: inset -50px 40px 50px rgba(84, 0, 255, 0.6);
+  background-color: rgba(215, 25, 43, 0.7);
+  box-shadow: inset -40px 30px 50px rgba(122, 8, 20, 0.8);
   filter: blur(50px);
   border-radius: 50%;
   animation: loadingCircle2 5s linear infinite;
@@ -87,9 +87,9 @@
   width: 400px;
   height: 400px;
   z-index: 1;
-  background-color: #f59bf8;
+  background-color: rgba(215, 25, 43, 0.45);
   transform: translate(-50%, 36%) scaleX(1.4);
-  box-shadow: inset 66px 35px 85px 0px rgba(85, 0, 255, 0.65);
+  box-shadow: inset 66px 35px 85px 0px rgba(122, 8, 20, 0.55);
   filter: blur(50px);
   border-radius: 50%;
   top: 50%;
@@ -198,6 +198,44 @@
   color: var(--accentColor);
   margin: 0;
 }
+.landing-tagline {
+  margin: 16px 0 24px;
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 10px;
+}
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: 0.2s ease;
+}
+.hero-cta.primary {
+  background: linear-gradient(135deg, #d7192b, #9d101b);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(215, 25, 43, 0.25);
+}
+.hero-cta.secondary {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.02);
+  color: #f4efe8;
+}
+.hero-cta:hover {
+  transform: translateY(-1px);
+}
 .landing-info h2 {
   margin: 0;
   margin-top: -20px;
@@ -217,7 +255,7 @@
   top: 0;
 }
 h2.landing-info-h2 {
-  color: #c481ff;
+  color: #f1d8a4;
   font-size: 42px;
   width: 120%;
   margin: 0;
@@ -229,6 +267,24 @@ h2.landing-info-h2 {
 .landing-h2-2 {
   position: absolute;
   top: 0;
+}
+.brand-mark {
+  position: fixed;
+  top: 24px;
+  left: 40px;
+  z-index: 30;
+  width: 52px;
+  height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.02);
+  color: #f5efe8;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 .landing-info-h2::after {
   content: "";

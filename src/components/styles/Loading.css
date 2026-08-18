@@ -2,8 +2,7 @@
   position: fixed;
   width: 100vw;
   height: var(--vh);
-  /* background-image: linear-gradient(#cbb1ff, #d8c4ff); */
-  background-color: #eae5ec;
+  background-color: #080808;
   z-index: 999999999;
   display: flex;
   place-items: center;
@@ -21,16 +20,16 @@
 }
 .loading-button::before {
   content: "";
-  background-color: #ffffff;
+  background: radial-gradient(circle, rgba(215, 25, 43, 0.9), rgba(215, 25, 43, 0));
   top: var(--mouse-y);
   left: var(--mouse-x);
   border-radius: 50%;
-  width: 60px;
-  height: 60px;
+  width: 80px;
+  height: 80px;
   opacity: 1;
   position: absolute;
   z-index: 99;
-  filter: blur(60px);
+  filter: blur(40px);
   opacity: 0;
   transform: translate(-50%, -50%);
 }
@@ -70,7 +69,7 @@
   overflow: visible;
 }
 .loading-hover {
-  background-color: #a87cff;
+  background: radial-gradient(circle, rgba(215, 25, 43, 0.9), rgba(215, 25, 43, 0));
   width: 250px;
   height: 120px;
   position: absolute;
@@ -283,7 +282,7 @@
   left: 0;
   width: 100%;
   transform: translateY(-50%);
-  color: var(--backgroundColor);
+  color: #ffffff;
   font-size: 60px;
   font-weight: 600;
   text-transform: uppercase;

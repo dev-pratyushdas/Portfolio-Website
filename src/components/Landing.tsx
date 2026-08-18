@@ -6,24 +6,23 @@ const Landing = ({ children }: PropsWithChildren) => {
     <>
       <div className="landing-section" id="landingDiv">
         <div className="landing-container">
+          <div className="brand-mark" aria-label="Pratyush Das logo">
+            <span>PD</span>
+          </div>
           <div className="landing-intro">
             <h2>Hello! I'm</h2>
             <h1>
-              MONCY
+              PRATYUSH
               <br />
-              <span>YOHANNAN</span>
+              <span>DAS</span>
             </h1>
           </div>
           <div className="landing-info">
-            <h3>A Creative</h3>
-            <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Designer</div>
-              <div className="landing-h2-2">Developer</div>
-            </h2>
-            <h2>
-              <div className="landing-h2-info">Developer</div>
-              <div className="landing-h2-info-1">Designer</div>
-            </h2>
+            <h3>Data Science • Technology • Analytics • Entrepreneurship</h3>
+            <p className="landing-tagline">
+              Building things that solve problems, not just projects that fill
+              resumes.
+            </p>
           </div>
         </div>
         {children}

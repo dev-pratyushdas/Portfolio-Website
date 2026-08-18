@@ -6,9 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I’m Pratyush Das, a Data Science student who likes to build, test,
+          and iterate on ideas that live at the intersection of technology,
+          analytics, and product thinking. I enjoy learning by doing, exploring
+          useful systems, and turning curiosity into practical projects that can
+          solve real problems.
         </p>
       </div>
     </div>
